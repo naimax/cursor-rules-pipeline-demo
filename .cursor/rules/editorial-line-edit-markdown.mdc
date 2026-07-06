@@ -1,0 +1,10 @@
+---
+description: Лин-редактура (09_edited_ru.md)
+globs: editorial/runs/**/09_*.md
+alwaysApply: false
+---
+
+# Лин-редактура 09
+
+- Правь `08` → `09` без искажения смысла и фактов; сомнительная фактура — пометка, не молчаливая замена.
+- В конце файла — краткий changelog правок (формат в [README](editorial/runs/README.md)).

@@ -1,0 +1,11 @@
+---
+description: Вердикт публикации (10_verdict.json)
+globs: editorial/runs/**/10_*.json
+alwaysApply: false
+---
+
+# 10_verdict.json
+
+- Строго JSON без комментариев; поля — в [README](editorial/runs/README.md).
+- `decision` только: `publish`, `revise`, `reject`.
+- Блокеры публикации перечисли в `blockers`; рекомендации в `recommendations`.

@@ -1,0 +1,10 @@
+---
+description: Черновик статьи (08_draft_ru.md)
+globs: editorial/runs/**/08_*.md
+alwaysApply: false
+---
+
+# Черновик 08
+
+- Обязательные секции — в [README](editorial/runs/README.md).
+- Опирайся на `07_enriched_context.md`; не добавляй факты без опоры в `06`/`07`.
